@@ -1,4 +1,4 @@
-C_FILES			= Colleen.c Grace.c
+C_FILES			= Colleen.c Grace.c Sully.c
 O_FILES			= $(C_FILES:%.c=%)
 
 all: $(O_FILES)
