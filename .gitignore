@@ -7,3 +7,5 @@ ASM/Sully
 *.o
 a.out
 test.txt
+tmp_*
+C/Grace_kid.c

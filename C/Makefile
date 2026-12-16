@@ -1,10 +1,10 @@
-C_FILES			= Colleen.c
-O_FILES			= $(C_FILES:%.c=%.o)
+C_FILES			= Colleen.c Grace.c
+O_FILES			= $(C_FILES:%.c=%)
 
 all: $(O_FILES)
 
-%.o: %.c
-	$(CC) %^ -o $($@:%.o=%)
+%: %.c
+	$(CC) $^ -o $@
 
 clean:
 	rm -rf $(O_FILES)
