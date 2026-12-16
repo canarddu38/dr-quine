@@ -4,3 +4,6 @@ C/Sully
 ASM/Colleen
 ASM/Grace
 ASM/Sully
+*.o
+a.out
+test.txt

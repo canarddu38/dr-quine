@@ -1,12 +1,14 @@
 #include <stdio.h>
+// add function
 int add(int a, int b)
 {
 	return a + b;
 }
-// i
+
 int main(void)
 {
-	// n
-	char *a="#include <stdio.h>%cint add(int a, int b)%c{%c%creturn a + b;%c}%c// i%cint main(void)%c{%c%c// n%c%cchar *a=%c%s%c;%c%cprintf(a,10,10,10,9,10,10,10,10,10,9,10,9,34,a,34,10,9,10,10);%c}%c";
-	printf(a,10,10,10,9,10,10,10,10,10,9,10,9,34,a,34,10,9,10,10);
+	// newline char
+	int n = add(7, 3);
+	char *a="#include <stdio.h>%c// add function%cint add(int a, int b)%c{%c%creturn a + b;%c}%c%cint main(void)%c{%c%c// newline char%c%cint n = add(7, 3);%c%cchar *a=%c%s%c;%c%cprintf(a,n,n,n,n,9,n,n,n,n,n,9,n,9,n,9,34,a,34,n,9,n,n);%c}%c";
+	printf(a,n,n,n,n,9,n,n,n,n,n,9,n,9,n,9,34,a,34,n,9,n,n);
 }

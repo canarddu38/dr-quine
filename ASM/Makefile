@@ -1,0 +1,17 @@
+S_FILES		= Colleen.s
+O_FILES		= $(S_FILES:%.s=%)
+
+all: $(O_FILES)
+
+%: %.s
+	nasm -f elf64 $^ -o $@.o
+	$(CC) $@.o -o $@
+
+clean:
+	rm -rf $(O_FILES)
+
+fclean: clean
+
+re: fclean all
+
+.PHONY: all clean fclean re
