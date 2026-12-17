@@ -8,9 +8,10 @@ all: $(O_FILES)
 	$(CC) $@.o -o $@
 
 clean:
-	rm -rf $(O_FILES)
+	rm -rf $(O_FILES:%=%.o)
 
 fclean: clean
+	rm -rf $(O_FILES)
 
 re: fclean all
 
