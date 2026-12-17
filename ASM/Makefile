@@ -1,4 +1,4 @@
-S_FILES		= Colleen.s Grace.s
+S_FILES		= Colleen.s Grace.s Sully.s
 O_FILES		= $(S_FILES:%.s=%)
 
 all: $(O_FILES)
